@@ -22,7 +22,11 @@ body{background:#0b1722;color:#f0f9ff}.site-header{background:#0ea5e9}.brand{col
 
 .spa-page[hidden]{display:none!important}.spa-page{min-height:calc(100vh - 150px)}.site-header{z-index:10}.side-menu{z-index:30}.backdrop{z-index:20}
 .equipment-art img{width:100%;height:100%;object-fit:cover;display:block}
+#page-cart h1{color:#38bdf8}
+.cart-row-details h3{color:#12385b}
+.cart-row label{color:#12385b}.cart-row label:nth-of-type(1),.cart-row label:nth-of-type(2){color:#12385b}.cart-row label:nth-of-type(1) input,.cart-row label:nth-of-type(2) input{color:#12385b;background:#f1faff}
 .cart-link{display:inline-flex;align-items:center;gap:7px}.cart-icon{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.cart-icon circle{fill:currentColor;stroke:none}
 .cart-row-image{width:110px;height:82px;border-radius:6px;overflow:hidden}.cart-row-image img{width:100%;height:100%;object-fit:cover;display:block}
-@media(max-width:950px){.cart-row{grid-template-columns:100px minmax(0,1fr) 90px 140px}.cart-row-image{width:100px;height:82px}.cart-row .remove-btn{grid-column:4}}
-@media(max-width:640px){.cart-row{grid-template-columns:84px minmax(0,1fr)}.cart-row-image{width:84px;height:70px}.cart-row>div:nth-child(2){grid-column:auto}.cart-row label{grid-column:auto}.cart-row .remove-btn{grid-column:auto}}
+@media(min-width:951px){.cart-row{grid-template-columns:110px minmax(180px,1fr) 90px 135px 135px 72px;align-items:center}.cart-row-details{min-width:0}.cart-row-details h3{margin:0 0 4px}.cart-row-details p{margin:0;white-space:nowrap}.cart-row label{display:flex;flex-direction:column;gap:5px}.cart-row label input{width:100%}.remove-btn{padding:8px 10px;white-space:nowrap;font-size:.82rem}.row-total{grid-column:2/-1}}
+@media(max-width:950px){.cart-row{grid-template-columns:100px minmax(0,1fr) 90px 140px}.cart-row-image{width:100px;height:82px}.cart-row-details p{white-space:normal}.cart-row label{display:flex;flex-direction:column;gap:5px}.cart-row .remove-btn{grid-column:4;padding:8px 10px;font-size:.82rem;white-space:nowrap}}
+@media(max-width:640px){.cart-row{grid-template-columns:84px minmax(0,1fr)}.cart-row-image{width:84px;height:70px}.cart-row-details{grid-column:auto}.cart-row-details p{white-space:normal}.cart-row label{grid-column:auto}.cart-row .remove-btn{grid-column:auto}.row-total{grid-column:1/-1}}
